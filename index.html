@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free site breakdown | Enrichr</title>
+<meta name="description" content="Send a URL and get a free breakdown of how that site is built: animations, WebGL, design tokens and assets.">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d9bff'/%3E%3Cpath d='M17 5 8 18h6l-2 9 10-14h-6z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#fafaf7;--fg:#16181d;--muted:#5b616e;--line:#e3e3dc;--card:#fff;--accent:#2f5bff;--accent-fg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1115;--fg:#eceef2;--muted:#9aa1ae;--line:#242833;--card:#161922;--accent:#7b9cff;--accent-fg:#0f1115}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 20px 40px}
+.brand{font-weight:650;letter-spacing:.01em;color:var(--muted);font-size:15px;margin:0 0 40px}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.15;margin:0 0 16px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 32px;font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:0 0 36px}
+.card h2{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 18px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);text-decoration:none;font-weight:600;padding:13px 20px;border-radius:10px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h3{font-size:16px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+ul{padding-left:20px;margin:0 0 36px}
+li{margin:0 0 8px}
+.small{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Enrichr</p>
+  <h1>See how any website is built.</h1>
+  <p class="lede">Enrichr opens a live site in a real browser and reports what is actually running: the animations, the 3D, the design tokens and every asset.</p>
+
+  <section class="card" aria-labelledby="offer">
+    <h2 id="offer">Free breakdown of a site you admire</h2>
+    <p>Send me the URL of any site, yours or someone else's. I will run it and email you the full breakdown within a day or two. It is free and there is no call.</p>
+    <a class="btn" href="mailto:hello@tryenrichr.com?subject=Breakdown%20request&amp;body=Site%20to%20break%20down%3A%20">Email me a URL</a>
+  </section>
+
+  <h3>What you get back</h3>
+  <ul>
+    <li><strong>Animation:</strong> which libraries are used (GSAP, ScrollTrigger, Lenis, Framer Motion and others), with the timings and easings.</li>
+    <li><strong>3D and WebGL:</strong> whether the page draws a scene, and what it renders.</li>
+    <li><strong>Design tokens:</strong> colours, type scale, spacing and fonts, as measured on the live page.</li>
+    <li><strong>Assets and performance:</strong> requests, total weight and the heaviest files.</li>
+  </ul>
+
+  <p class="small">Want to run it yourself? <a href="https://enrichr.dev/?utm_source=tryenrichr.com&amp;utm_medium=site" rel="noopener nofollow">Try Enrichr</a>.</p>
+
+  <footer>
+    <p>Enrichr, 1900 Haight St, San Francisco, CA 94117, USA.<br>
+    Questions: <a href="mailto:hello@tryenrichr.com">hello@tryenrichr.com</a>. If you got an email from us and want no more, reply "unsubscribe" and we will not write again.<br>
+    This page uses no cookies and no tracking.</p>
+  </footer>
+</main>
+</body>
+</html>
